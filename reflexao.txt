@@ -1,0 +1,31 @@
+# QUESTÕES ANTERIORES
+1. Git e o pilar da rastreabilidade Rastreabilidade garante que cada alteração fique documentada e
+identificada. Essa capacidade de acompanhar todo o percurso do código é o que sustenta o
+trabalho sincronizado entre vários desenvolvedores.
+
+2. Branches como técnica de divisão Criar branches é dividir o desenvolvimento em subtarefas
+independentes, reduzindo a complexidade. Essa prática segue o pensamento computacional ao
+separar problemas em partes simples que depois podem ser integradas.
+
+3. Commits como estrutura lógica de progresso O git commit funciona como um marcador lógico no
+desenvolvimento. Ele permite acompanhar passo a passo o crescimento do projeto, tornando a
+evolução previsível e bem organizada.
+
+4. Diferença entre métodos dedutivo e indutivo Indução observa casos específicos e produz
+generalizações que podem não ser definitivas. Dedução parte de verdades aceitas e chega a
+conclusões obrigatórias. Lógica é a base das ciências porque organiza argumentos e valida
+modelos. Confundir os métodos gera raciocínios incorretos.
+
+5. Lógica no uso diário do Git git status executa verificações lógicas sobre o repositório. git diff
+identifica diferenças reais entre versões. git log mostra uma cadeia dedutiva de eventos. Git opera
+com lógica dedutiva ao produzir resultados confirmáveis e consistentes a partir de estados claros.
+
+----------------------------------
+
+# LETRA a
+No Git, usamos a lógica dedutiva como um detetive que soluciona um mistério.
+Sabemos, por exemplo, que "algo deu errado no último commit" (a pista geral).
+Ao ver que um arquivo específico está com problema (a evidência concreta), conectamos essas informações para concluir:
+"o erro deve estar na alteração que fiz neste arquivo há pouco". Essa forma de pensar, partindo de uma regra geral para explicar um caso particular, é a lógica dedutiva em ação no nosso dia a dia.
+
+ 
