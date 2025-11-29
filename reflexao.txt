@@ -29,3 +29,10 @@ Ao ver que um arquivo específico está com problema (a evidência concreta), co
 "o erro deve estar na alteração que fiz neste arquivo há pouco". Essa forma de pensar, partindo de uma regra geral para explicar um caso particular, é a lógica dedutiva em ação no nosso dia a dia.
 
  
+#LETRA b 
+A decomposição no Git aparece quando quebramos tarefas grandes em branches menores.
+Em vez de uma branch gigante para "redesign do site", criamos várias: uma para o cabeçalho, outra para o formulário, uma para as cores.
+Cada branch vira um pacote isolado para uma melhoria específica.
+
+Na manutenção, usamos a mesma lógica: se algo quebra, criamos uma branch focada só naquele conserto, sem misturar com outros trabalhos.
+Assim, problemas complexos viram várias soluções simples, organizadas em pacotes separados que depois se juntam no resultado final.
